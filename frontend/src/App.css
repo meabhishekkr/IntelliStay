@@ -1,0 +1,135 @@
+/* frontend/src/App.css */
+
+/* Container for main content */
+.app-container {
+  padding: 20px;
+  background-color: #fff; /* White background for main content */
+  margin-top: 20px;
+  border-radius: 8px; /* Slightly rounded corners */
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow effect */
+}
+
+/* Section spacing for each page */
+section {
+  margin-bottom: 40px;
+}
+
+/* Headings for sections */
+section h2 {
+  font-size: 2rem;
+  color: #2c3e50;
+  margin-bottom: 15px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+/* Main content area */
+.main-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Text content styling */
+.text-content {
+  font-size: 1rem;
+  color: #555; /* Slightly lighter text */
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Buttons specific to content */
+.button-primary {
+  background-color: #3498db; /* Primary button color */
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.button-primary:hover {
+  background-color: #2980b9; /* Darker blue on hover */
+}
+
+.button-secondary {
+  background-color: #95a5a6; /* Grey background for secondary buttons */
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.button-secondary:hover {
+  background-color: #7f8c8d; /* Darker grey on hover */
+}
+
+/* Input field styles */
+input[type="text"], input[type="email"], input[type="password"], input[type="number"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  resize: vertical;
+}
+
+/* Form containers */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+/* Section for larger elements */
+.larger-elements {
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.05); /* Slight shadow for distinction */
+}
+
+/* Media Query for smaller screens */
+@media (max-width: 768px) {
+  /* On smaller screens, adjust padding and margins */
+  .app-container {
+    padding: 15px;
+  }
+
+  section h2 {
+    font-size: 1.5rem; /* Slightly smaller heading */
+  }
+
+  .main-content {
+    padding: 0 10px;
+  }
+
+  .button-primary,
+  .button-secondary {
+    width: 100%; /* Make buttons full-width on smaller screens */
+  }
+
+  input[type="text"], input[type="email"], input[type="password"], input[type="number"] {
+    font-size: 0.9rem; /* Slightly smaller input fields on mobile */
+  }
+
+  textarea {
+    font-size: 0.9rem; /* Adjust textarea size for mobile */
+  }
+}

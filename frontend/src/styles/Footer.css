@@ -1,0 +1,17 @@
+/* src/components/Footer.css */
+@import 'tailwindcss';
+.footer-container {
+  @apply bg-gray-900 text-white py-6 mt-10;
+}
+
+.footer-content {
+  @apply max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4;
+}
+
+.footer-links {
+  @apply flex gap-6;
+}
+
+.footer-links a {
+  @apply text-gray-300 hover:text-white transition-colors duration-300;
+}

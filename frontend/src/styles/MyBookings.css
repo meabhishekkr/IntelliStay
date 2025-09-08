@@ -1,0 +1,29 @@
+@import 'tailwindcss';
+.my-bookings-container {
+    @apply p-8;
+  }
+  
+  .my-bookings-container h2 {
+    @apply text-2xl font-bold mb-6 text-gray-800;
+  }
+  
+  .booking-card {
+    @apply border border-gray-300 p-6 mb-6 rounded-lg bg-white shadow-sm;
+  }
+  
+  .booking-card h3 {
+    @apply text-lg font-semibold text-blue-700 mb-2;
+  }
+  
+  .booking-card p {
+    @apply text-gray-700 mb-1;
+  }
+  
+  .booking-cancelled {
+    @apply text-red-600 font-bold mt-2;
+  }
+  
+  .cancel-button {
+    @apply mt-4 text-red-500 font-medium hover:underline;
+  }
+  

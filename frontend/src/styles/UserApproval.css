@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+.user-approval-container {
+  @apply max-w-2xl mx-auto mt-12 p-6 bg-white shadow-md rounded-lg;
+}
+
+.user-approval-container h2 {
+  @apply text-2xl font-bold mb-4 text-center text-gray-800;
+}
+
+.user-approval-container p {
+  @apply text-center text-gray-600;
+}
+
+.user-approval-container ul {
+  @apply space-y-4;
+}
+
+.user-approval-container li {
+  @apply flex items-center justify-between border p-4 rounded-md shadow-sm;
+}
+
+.user-approval-container button {
+  @apply bg-indigo-600 text-white px-4 py-1 rounded-md hover:bg-indigo-700 transition-colors;
+}

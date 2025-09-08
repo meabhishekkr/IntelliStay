@@ -1,0 +1,70 @@
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+@import 'tailwindcss'; 
+
+.navbar {
+  @apply bg-white shadow-md px-6 py-4 flex justify-between items-center sticky top-0 z-50;
+}
+.logo-title {
+  @apply flex items-center space-x-2 cursor-pointer;
+}
+.logo {
+  @apply w-8 h-8 rounded-full border-2 border-gray-300;
+}
+.navbar-title {
+  @apply text-2xl font-bold text-blue-600;
+}
+
+.nav-links {
+  @apply flex items-center space-x-4;
+}
+
+.nav-link {
+  @apply text-gray-700 hover:text-blue-500 transition;
+}
+
+.profile-container {
+  @apply relative;
+}
+
+.profile-toggle {
+  @apply flex items-center space-x-2 cursor-pointer;
+}
+
+.profile-icon {
+  @apply w-8 h-8 rounded-full border-2 border-gray-300;
+}
+
+.user-name {
+  @apply text-gray-700 font-medium;
+}
+
+.dropdown-menu {
+  @apply absolute right-0 mt-2 w-48 bg-white border rounded-lg shadow-lg py-2 z-50;
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+.dropdown-username {
+  @apply block px-4 py-2 text-sm text-gray-600;
+}
+
+.dropdown-item {
+  @apply block px-4 py-2 hover:bg-gray-100 text-gray-700;
+}
+
+.logout {
+  @apply text-red-600 text-left w-full;
+}
+
+/* Optional fade-in keyframe for dropdown */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
